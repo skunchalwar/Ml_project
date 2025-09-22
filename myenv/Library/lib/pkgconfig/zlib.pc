@@ -1,0 +1,13 @@
+prefix=C:/Users/Admin/Machine_Learning/25E111HS_DSML_12to02/ML_projects/myenv/Library
+exec_prefix=C:/Users/Admin/Machine_Learning/25E111HS_DSML_12to02/ML_projects/myenv/Library
+libdir=C:/Users/Admin/Machine_Learning/25E111HS_DSML_12to02/ML_projects/myenv/Library/lib
+sharedlibdir=C:/Users/Admin/Machine_Learning/25E111HS_DSML_12to02/ML_projects/myenv/Library/lib
+includedir=C:/Users/Admin/Machine_Learning/25E111HS_DSML_12to02/ML_projects/myenv/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.3.1
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
